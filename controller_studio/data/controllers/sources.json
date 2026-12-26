@@ -1,0 +1,12 @@
+{
+  "commit": "a6d1113b0b3b2438bbbcb08a33f9a25eb2391d7c",
+  "files": {
+    "ps3": "Connection Icon Pack/Controller Type/SVG/VSCView DualShock 3 Controller.svg",
+    "ps4": "Controller Asset Pack/DualShock 4 Controller Images/Default Theme/Theme SVG/DS4 V2 VSC SVG.svg",
+    "ps5": "Controller Asset Pack/DualSense Controller Image/Default/Theme SVG/DualSense VSCView SVG.svg",
+    "xbox_360": "Controller Asset Pack/Xbox 360 Controller Images/Default Theme/Theme SVG/Xbox 360 VSCView - White.svg",
+    "xbox_one": "Controller Asset Pack/Xbox Wireless Controller Images/Default Theme/Theme SVG/Xbox One Color/Xbox One Controller VSCView Black.svg",
+    "xbox_series": "Controller Asset Pack/Xbox Wireless Controller Images/Default Theme/Theme SVG/Xbox Series X Color/Xbox Series X Controller VSCView Black.svg",
+    "switch": "Controller Asset Pack/Nintendo Switch Controller Images/Switch Pro Controller/Default Theme/Theme SVG/Switch Pro Controller VSCView.svg"
+  }
+}

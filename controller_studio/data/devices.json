@@ -1,0 +1,555 @@
+[
+  {
+    "profile": "sony_ds3_usb_0268",
+    "name": "Sony DualShock 3",
+    "family": "ps3",
+    "vendor_id": 1356,
+    "product_id": 616
+  },
+  {
+    "profile": "sony_ps3_nav_usb_042f",
+    "name": "Sony PS3 Navigation Controller (CECH-ZCS1U)",
+    "family": "ps3",
+    "vendor_id": 1356,
+    "product_id": 1071
+  },
+  {
+    "profile": "sony_ds4_usb_05c4",
+    "name": "Sony DualShock 4 USB (CUH-ZCT1)",
+    "family": "ps4",
+    "vendor_id": 1356,
+    "product_id": 1476
+  },
+  {
+    "profile": "sony_ds4_usb_09cc",
+    "name": "Sony DualShock 4 USB (CUH-ZCT2)",
+    "family": "ps4",
+    "vendor_id": 1356,
+    "product_id": 2508
+  },
+  {
+    "profile": "sony_ds5_usb_0ce6",
+    "name": "Sony DualSense",
+    "family": "ps5",
+    "vendor_id": 1356,
+    "product_id": 3302
+  },
+  {
+    "profile": "sony_ds5_edge_usb_0df2",
+    "name": "Sony DualSense Edge",
+    "family": "ps5",
+    "vendor_id": 1356,
+    "product_id": 3570
+  },
+  {
+    "profile": "sony_access_usb_0e5f",
+    "name": "Sony Access Controller",
+    "family": "ps5",
+    "vendor_id": 1356,
+    "product_id": 3679
+  },
+  {
+    "profile": "sony_ds4_receiver_0ba0",
+    "name": "Sony DualShock 4 USB Wireless Adapter",
+    "family": "ps4",
+    "vendor_id": 1356,
+    "product_id": 2976
+  },
+  {
+    "profile": "sony_strikepack_05c5",
+    "name": "Collective Minds Strike Pack FPS Dominator",
+    "family": "ps4",
+    "vendor_id": 1356,
+    "product_id": 1477
+  },
+  {
+    "profile": "hori_horipad4_fps_0055",
+    "name": "HORIPAD 4 FPS",
+    "family": "ps4",
+    "vendor_id": 3853,
+    "product_id": 85
+  },
+  {
+    "profile": "hori_fighting_commander4_005e",
+    "name": "HORI Fighting Commander 4",
+    "family": "ps4",
+    "vendor_id": 3853,
+    "product_id": 94
+  },
+  {
+    "profile": "hori_fighting_commander_octa_0162",
+    "name": "HORI Fighting Commander OCTA",
+    "family": "ps4",
+    "vendor_id": 3853,
+    "product_id": 354
+  },
+  {
+    "profile": "nacon_revolution_pro_0d01",
+    "name": "NACON Revolution Pro Controller",
+    "family": "ps4",
+    "vendor_id": 5227,
+    "product_id": 3329
+  },
+  {
+    "profile": "astro_c40_0025",
+    "name": "Astro C40",
+    "family": "ps4",
+    "vendor_id": 39046,
+    "product_id": 37
+  },
+  {
+    "profile": "razer_raiju_1000",
+    "name": "Razer Raiju PS4",
+    "family": "ps4",
+    "vendor_id": 5426,
+    "product_id": 4096
+  },
+  {
+    "profile": "nacon_revolution5_ps5_0d19",
+    "name": "NACON Revolution 5 Pro",
+    "family": "ps5",
+    "vendor_id": 12933,
+    "product_id": 3353
+  },
+  {
+    "profile": "microsoft_xbox_orig_0202",
+    "name": "Microsoft Xbox Controller",
+    "family": "xbox",
+    "vendor_id": 1118,
+    "product_id": 514
+  },
+  {
+    "profile": "microsoft_xbox_orig_0285",
+    "name": "Microsoft Xbox Controller (JP)",
+    "family": "xbox",
+    "vendor_id": 1118,
+    "product_id": 645
+  },
+  {
+    "profile": "microsoft_xbox_orig_0287",
+    "name": "Microsoft Xbox Controller S",
+    "family": "xbox",
+    "vendor_id": 1118,
+    "product_id": 647
+  },
+  {
+    "profile": "microsoft_xbox360_usb_028e",
+    "name": "Xbox 360 Wired Controller",
+    "family": "xbox_360",
+    "vendor_id": 1118,
+    "product_id": 654
+  },
+  {
+    "profile": "microsoft_xbox360_usb_028f",
+    "name": "Xbox 360 Wired Controller v2",
+    "family": "xbox_360",
+    "vendor_id": 1118,
+    "product_id": 655
+  },
+  {
+    "profile": "microsoft_xbox360_receiver_0719",
+    "name": "Xbox 360 Wireless Receiver",
+    "family": "xbox_360",
+    "vendor_id": 1118,
+    "product_id": 1817
+  },
+  {
+    "profile": "microsoft_xbox360_receiver_0291",
+    "name": "Xbox 360 Wireless Receiver (Xbox)",
+    "family": "xbox_360",
+    "vendor_id": 1118,
+    "product_id": 657
+  },
+  {
+    "profile": "logitech_f310_c21d",
+    "name": "Logitech Gamepad F310",
+    "family": "xbox_360",
+    "vendor_id": 1133,
+    "product_id": 49693
+  },
+  {
+    "profile": "logitech_f510_c21e",
+    "name": "Logitech Gamepad F510",
+    "family": "xbox_360",
+    "vendor_id": 1133,
+    "product_id": 49694
+  },
+  {
+    "profile": "logitech_f710_c21f",
+    "name": "Logitech Gamepad F710",
+    "family": "xbox_360",
+    "vendor_id": 1133,
+    "product_id": 49695
+  },
+  {
+    "profile": "logitech_chillstream_c242",
+    "name": "Logitech ChillStream",
+    "family": "xbox_360",
+    "vendor_id": 1133,
+    "product_id": 49730
+  },
+  {
+    "profile": "madcatz_xbox360_usb_4716",
+    "name": "Mad Catz Xbox 360 Wired Controller",
+    "family": "xbox_360",
+    "vendor_id": 1848,
+    "product_id": 18198
+  },
+  {
+    "profile": "madcatz_xbox360_fightpad_4728",
+    "name": "Mad Catz Street Fighter IV FightPad",
+    "family": "xbox_360",
+    "vendor_id": 1848,
+    "product_id": 18216
+  },
+  {
+    "profile": "pdp_xbox360_usb_0113",
+    "name": "PDP Afterglow Xbox 360 Controller",
+    "family": "xbox_360",
+    "vendor_id": 3695,
+    "product_id": 275
+  },
+  {
+    "profile": "pdp_xbox360_usb_0133",
+    "name": "PDP Xbox 360 Wired Controller",
+    "family": "xbox_360",
+    "vendor_id": 3695,
+    "product_id": 307
+  },
+  {
+    "profile": "pdp_xbox360_usb_0213",
+    "name": "PDP Afterglow Xbox 360 Gamepad",
+    "family": "xbox_360",
+    "vendor_id": 3695,
+    "product_id": 531
+  },
+  {
+    "profile": "pdp_xbox360_usb_0501",
+    "name": "PDP Xbox 360 Controller",
+    "family": "xbox_360",
+    "vendor_id": 3695,
+    "product_id": 1281
+  },
+  {
+    "profile": "powera_xbox360_usb_281f",
+    "name": "PowerA Xbox 360 Wired Controller",
+    "family": "xbox_360",
+    "vendor_id": 8406,
+    "product_id": 10271
+  },
+  {
+    "profile": "afterglow_xbox360_usb_f900",
+    "name": "Afterglow Xbox 360 Wired Controller",
+    "family": "xbox_360",
+    "vendor_id": 7085,
+    "product_id": 63744
+  },
+  {
+    "profile": "microsoft_xboxone_usb_02d1",
+    "name": "Xbox One Controller",
+    "family": "xbox_one",
+    "vendor_id": 1118,
+    "product_id": 721
+  },
+  {
+    "profile": "microsoft_xboxone_usb_02dd",
+    "name": "Xbox One Controller (2015 firmware)",
+    "family": "xbox_one",
+    "vendor_id": 1118,
+    "product_id": 733
+  },
+  {
+    "profile": "microsoft_xboxone_elite_usb_02e3",
+    "name": "Xbox One Elite Controller",
+    "family": "xbox_one",
+    "vendor_id": 1118,
+    "product_id": 739
+  },
+  {
+    "profile": "microsoft_xboxone_s_usb_02ea",
+    "name": "Xbox One S Controller",
+    "family": "xbox_one",
+    "vendor_id": 1118,
+    "product_id": 746
+  },
+  {
+    "profile": "microsoft_xboxone_elite2_usb_0b00",
+    "name": "Xbox Elite Series 2 Controller",
+    "family": "xbox_one",
+    "vendor_id": 1118,
+    "product_id": 2816
+  },
+  {
+    "profile": "microsoft_xbox_adaptive_usb_0b0a",
+    "name": "Xbox Adaptive Controller",
+    "family": "xbox_one",
+    "vendor_id": 1118,
+    "product_id": 2826
+  },
+  {
+    "profile": "microsoft_xboxseries_usb_0b12",
+    "name": "Xbox Series X|S Controller",
+    "family": "xbox_series",
+    "vendor_id": 1118,
+    "product_id": 2834
+  },
+  {
+    "profile": "pdp_xboxone_usb_013a",
+    "name": "PDP Xbox One Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 314
+  },
+  {
+    "profile": "pdp_xboxone_usb_02ab",
+    "name": "PDP Xbox One Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 683
+  },
+  {
+    "profile": "hori_horipad_one_0067",
+    "name": "HORIPAD ONE",
+    "family": "xbox_one",
+    "vendor_id": 3853,
+    "product_id": 103
+  },
+  {
+    "profile": "powera_xboxone_usb_202c",
+    "name": "PowerA Xbox One Controller",
+    "family": "xbox_one",
+    "vendor_id": 8406,
+    "product_id": 8236
+  },
+  {
+    "profile": "powera_xboxone_usb_541a",
+    "name": "PowerA Xbox One Mini Wired Controller",
+    "family": "xbox_one",
+    "vendor_id": 9414,
+    "product_id": 21530
+  },
+  {
+    "profile": "powera_xboxone_usb_542a",
+    "name": "PowerA Xbox ONE Spectra",
+    "family": "xbox_one",
+    "vendor_id": 9414,
+    "product_id": 21546
+  },
+  {
+    "profile": "powera_xboxone_usb_543a",
+    "name": "PowerA Xbox One Wired Controller",
+    "family": "xbox_one",
+    "vendor_id": 9414,
+    "product_id": 21562
+  },
+  {
+    "profile": "powera_xboxone_usb_551a",
+    "name": "PowerA Fusion Pro Controller",
+    "family": "xbox_one",
+    "vendor_id": 9414,
+    "product_id": 21786
+  },
+  {
+    "profile": "powera_xboxone_usb_561a",
+    "name": "PowerA Fusion Controller",
+    "family": "xbox_one",
+    "vendor_id": 9414,
+    "product_id": 22042
+  },
+  {
+    "profile": "powera_xbox360_usb_5300",
+    "name": "PowerA Mini Pro EX Controller",
+    "family": "xbox_360",
+    "vendor_id": 9414,
+    "product_id": 21248
+  },
+  {
+    "profile": "powera_xbox360_usb_530a",
+    "name": "PowerA Xbox 360 Pro EX Controller",
+    "family": "xbox_360",
+    "vendor_id": 9414,
+    "product_id": 21258
+  },
+  {
+    "profile": "powera_xbox360_usb_531a",
+    "name": "PowerA Pro EX Controller",
+    "family": "xbox_360",
+    "vendor_id": 9414,
+    "product_id": 21274
+  },
+  {
+    "profile": "pdp_xbox360_usb_011f",
+    "name": "PDP Rock Candy Xbox 360 Controller",
+    "family": "xbox_360",
+    "vendor_id": 3695,
+    "product_id": 287
+  },
+  {
+    "profile": "pdp_xbox360_usb_021f",
+    "name": "PDP Rock Candy Xbox 360 Controller",
+    "family": "xbox_360",
+    "vendor_id": 3695,
+    "product_id": 543
+  },
+  {
+    "profile": "pdp_xboxone_usb_0139",
+    "name": "PDP Afterglow Xbox One Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 313
+  },
+  {
+    "profile": "pdp_xboxone_usb_0146",
+    "name": "PDP Rock Candy Xbox One Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 326
+  },
+  {
+    "profile": "pdp_xboxone_usb_0161",
+    "name": "PDP Xbox One Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 353
+  },
+  {
+    "profile": "pdp_xboxone_usb_0162",
+    "name": "PDP Xbox One Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 354
+  },
+  {
+    "profile": "pdp_xboxone_usb_02a4",
+    "name": "PDP Xbox One Stealth Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 676
+  },
+  {
+    "profile": "pdp_xboxone_usb_02a6",
+    "name": "PDP Xbox One Camo Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 678
+  },
+  {
+    "profile": "pdp_xboxone_usb_02b3",
+    "name": "PDP Afterglow Prismatic Controller",
+    "family": "xbox_one",
+    "vendor_id": 3695,
+    "product_id": 691
+  },
+  {
+    "profile": "powera_xboxseries_usb_2001",
+    "name": "PowerA Xbox Series Wired Controller",
+    "family": "xbox_series",
+    "vendor_id": 8406,
+    "product_id": 8193
+  },
+  {
+    "profile": "powera_xboxseries_usb_2009",
+    "name": "PowerA Enhanced Xbox Series Controller",
+    "family": "xbox_series",
+    "vendor_id": 8406,
+    "product_id": 8201
+  },
+  {
+    "profile": "powera_xboxseries_usb_2064",
+    "name": "PowerA Wired Controller for Xbox",
+    "family": "xbox_series",
+    "vendor_id": 8406,
+    "product_id": 8292
+  },
+  {
+    "profile": "eightbitdo_xboxone_pro2_2000",
+    "name": "8BitDo Pro 2 Wired for Xbox",
+    "family": "xbox_one",
+    "vendor_id": 11720,
+    "product_id": 8192
+  },
+  {
+    "profile": "eightbitdo_xboxone_ultimate_200f",
+    "name": "8BitDo Ultimate 3-mode for Xbox",
+    "family": "xbox_series",
+    "vendor_id": 11720,
+    "product_id": 8207
+  },
+  {
+    "profile": "eightbitdo_xinput_3106",
+    "name": "8BitDo Ultimate / Pro 2 XInput",
+    "family": "xbox_360",
+    "vendor_id": 11720,
+    "product_id": 12550
+  },
+  {
+    "profile": "eightbitdo_xinput_3109",
+    "name": "8BitDo Ultimate Bluetooth XInput",
+    "family": "xbox_360",
+    "vendor_id": 11720,
+    "product_id": 12553
+  },
+  {
+    "profile": "eightbitdo_xinput_310a",
+    "name": "8BitDo Ultimate 2C XInput",
+    "family": "xbox_360",
+    "vendor_id": 11720,
+    "product_id": 12554
+  },
+  {
+    "profile": "eightbitdo_xinput_310b",
+    "name": "8BitDo Ultimate 2 XInput",
+    "family": "xbox_360",
+    "vendor_id": 11720,
+    "product_id": 12555
+  },
+  {
+    "profile": "eightbitdo_xinput_6001",
+    "name": "8BitDo SN30 Pro XInput",
+    "family": "xbox_360",
+    "vendor_id": 11720,
+    "product_id": 24577
+  },
+  {
+    "profile": "dragonrise_generic_0006",
+    "name": "DragonRise Generic USB Gamepad",
+    "family": "pc",
+    "vendor_id": 121,
+    "product_id": 6
+  },
+  {
+    "profile": "nintendo_switch_pro_usb_2009",
+    "name": "Nintendo Switch Pro Controller",
+    "family": "switch",
+    "vendor_id": 1406,
+    "product_id": 8201
+  },
+  {
+    "profile": "nintendo_switch_charging_grip_200e",
+    "name": "Nintendo Joy-Con Charging Grip",
+    "family": "switch",
+    "vendor_id": 1406,
+    "product_id": 8206
+  },
+  {
+    "profile": "hori_switch_rap_v_hayabusa_00d8",
+    "name": "HORI Real Arcade Pro V Hayabusa Switch",
+    "family": "switch",
+    "vendor_id": 3853,
+    "product_id": 216
+  },
+  {
+    "profile": "powera_switch_pro_usb_0002",
+    "name": "PowerA Switch Pro Controller (1509988-04)",
+    "family": "switch",
+    "vendor_id": 8406,
+    "product_id": 2
+  },
+  {
+    "profile": "eightbitdo_xbox_ultimate_2002",
+    "name": "8BitDo Ultimate Wired for Xbox",
+    "family": "xbox_series",
+    "vendor_id": 11720,
+    "product_id": 8194
+  }
+]

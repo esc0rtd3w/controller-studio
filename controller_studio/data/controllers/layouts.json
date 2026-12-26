@@ -1,0 +1,663 @@
+{
+  "ps4": {
+    "buttons": {
+      "0": {
+        "element": "g3091"
+      },
+      "1": {
+        "element": "g3098"
+      },
+      "2": {
+        "element": "g3127"
+      },
+      "3": {
+        "element": "g3134"
+      },
+      "4": {
+        "element": "g2827"
+      },
+      "5": {
+        "element": "g3630"
+      },
+      "6": {
+        "element": "g2810"
+      },
+      "7": {
+        "element": "g4305"
+      },
+      "8": {
+        "element": "g4295"
+      },
+      "9": {
+        "element": "g2888-6"
+      },
+      "10": {
+        "element": "g4285-6"
+      },
+      "11": {
+        "element": "g3194"
+      },
+      "12": {
+        "element": "g3221"
+      },
+      "13": {
+        "element": "g3214"
+      },
+      "14": {
+        "element": "g3206"
+      },
+      "20": {
+        "element": "g4867"
+      }
+    },
+    "sticks": [
+      {
+        "element": "g4305"
+      },
+      {
+        "element": "g4295"
+      }
+    ],
+    "triggers": [
+      {
+        "element": "g2888"
+      },
+      {
+        "element": "g4285"
+      }
+    ]
+  },
+  "ps5": {
+    "buttons": {
+      "0": {
+        "element": "g50495"
+      },
+      "1": {
+        "element": "g50489"
+      },
+      "2": {
+        "element": "g50501"
+      },
+      "3": {
+        "element": "g50483"
+      },
+      "4": {
+        "element": "g50533"
+      },
+      "5": {
+        "element": "path1961"
+      },
+      "6": {
+        "element": "g50517"
+      },
+      "7": {
+        "element": "g5800"
+      },
+      "8": {
+        "element": "g5696"
+      },
+      "9": {
+        "element": "g1288"
+      },
+      "10": {
+        "element": "g59279"
+      },
+      "11": {
+        "element": "g50669"
+      },
+      "12": {
+        "element": "g50681"
+      },
+      "13": {
+        "element": "g50644"
+      },
+      "14": {
+        "element": "g50675"
+      },
+      "15": {
+        "element": "g50737"
+      },
+      "20": {
+        "region": [
+          0.3,
+          0.2,
+          0.4,
+          0.38
+        ]
+      }
+    },
+    "sticks": [
+      {
+        "element": "g5800"
+      },
+      {
+        "element": "g5696"
+      }
+    ],
+    "triggers": [
+      {
+        "element": "g51182-0"
+      },
+      {
+        "element": "g51166-6"
+      }
+    ]
+  },
+  "xbox_360": {
+    "buttons": {
+      "0": {
+        "element": "g3561"
+      },
+      "1": {
+        "element": "g3555"
+      },
+      "2": {
+        "element": "g3567"
+      },
+      "3": {
+        "element": "g3573"
+      },
+      "4": {
+        "element": "g48908"
+      },
+      "5": {
+        "element": "g48924"
+      },
+      "6": {
+        "element": "g48898"
+      },
+      "7": {
+        "element": "g8690"
+      },
+      "8": {
+        "element": "g95973"
+      },
+      "9": {
+        "element": "g28984"
+      },
+      "10": {
+        "element": "g28988"
+      },
+      "11": {
+        "element": "g22773",
+        "clip": [
+          0.27,
+          0,
+          0.46,
+          0.38
+        ]
+      },
+      "12": {
+        "element": "g22773",
+        "clip": [
+          0.27,
+          0.62,
+          0.46,
+          0.38
+        ]
+      },
+      "13": {
+        "element": "g22773",
+        "clip": [
+          0,
+          0.27,
+          0.38,
+          0.46
+        ]
+      },
+      "14": {
+        "element": "g22773",
+        "clip": [
+          0.62,
+          0.27,
+          0.38,
+          0.46
+        ]
+      }
+    },
+    "sticks": [
+      {
+        "element": "g8690"
+      },
+      {
+        "element": "g95973"
+      }
+    ],
+    "triggers": [
+      {
+        "element": "g8117"
+      },
+      {
+        "element": "g8124"
+      }
+    ]
+  },
+  "xbox_one": {
+    "buttons": {
+      "0": {
+        "element": "g16786"
+      },
+      "1": {
+        "element": "g16781"
+      },
+      "2": {
+        "element": "g16791"
+      },
+      "3": {
+        "element": "g16776"
+      },
+      "4": {
+        "element": "g8820"
+      },
+      "5": {
+        "element": "g13092"
+      },
+      "6": {
+        "element": "g8857"
+      },
+      "7": {
+        "element": "g95973"
+      },
+      "8": {
+        "element": "g4173"
+      },
+      "9": {
+        "element": "g11266",
+        "clip": [
+          0,
+          0,
+          0.45,
+          1
+        ]
+      },
+      "10": {
+        "element": "g11266",
+        "clip": [
+          0.55,
+          0,
+          0.45,
+          1
+        ]
+      },
+      "11": {
+        "element": "g46774-9",
+        "clip": [
+          0.27,
+          0,
+          0.46,
+          0.38
+        ]
+      },
+      "12": {
+        "element": "g46774-9",
+        "clip": [
+          0.27,
+          0.62,
+          0.46,
+          0.38
+        ]
+      },
+      "13": {
+        "element": "g46774-9",
+        "clip": [
+          0,
+          0.27,
+          0.38,
+          0.46
+        ]
+      },
+      "14": {
+        "element": "g46774-9",
+        "clip": [
+          0.62,
+          0.27,
+          0.38,
+          0.46
+        ]
+      }
+    },
+    "sticks": [
+      {
+        "element": "g95973"
+      },
+      {
+        "element": "g4173"
+      }
+    ],
+    "triggers": [
+      {
+        "element": "g18159"
+      },
+      {
+        "element": "g18165"
+      }
+    ]
+  },
+  "xbox_series": {
+    "buttons": {
+      "0": {
+        "element": "g13159"
+      },
+      "1": {
+        "element": "g13164"
+      },
+      "2": {
+        "element": "g13174"
+      },
+      "3": {
+        "element": "g13169"
+      },
+      "4": {
+        "element": "g8820"
+      },
+      "5": {
+        "element": "g13092"
+      },
+      "6": {
+        "element": "g8857"
+      },
+      "7": {
+        "element": "g95973"
+      },
+      "8": {
+        "element": "g4173"
+      },
+      "9": {
+        "element": "g1756",
+        "clip": [
+          0,
+          0,
+          0.45,
+          1
+        ]
+      },
+      "10": {
+        "element": "g1756",
+        "clip": [
+          0.55,
+          0,
+          0.45,
+          1
+        ]
+      },
+      "15": {
+        "element": "g1033"
+      },
+      "11": {
+        "element": "g4338",
+        "clip": [
+          0.27,
+          0,
+          0.46,
+          0.38
+        ]
+      },
+      "12": {
+        "element": "g4338",
+        "clip": [
+          0.27,
+          0.62,
+          0.46,
+          0.38
+        ]
+      },
+      "13": {
+        "element": "g4338",
+        "clip": [
+          0,
+          0.27,
+          0.38,
+          0.46
+        ]
+      },
+      "14": {
+        "element": "g4338",
+        "clip": [
+          0.62,
+          0.27,
+          0.38,
+          0.46
+        ]
+      }
+    },
+    "sticks": [
+      {
+        "element": "g95973"
+      },
+      {
+        "element": "g4173"
+      }
+    ],
+    "triggers": [
+      {
+        "element": "path17344"
+      },
+      {
+        "element": "g27170"
+      }
+    ]
+  },
+  "switch": {
+    "buttons": {
+      "0": {
+        "element": "g10417"
+      },
+      "1": {
+        "element": "g10422"
+      },
+      "2": {
+        "element": "g10432"
+      },
+      "3": {
+        "element": "g10427"
+      },
+      "4": {
+        "element": "g1445"
+      },
+      "5": {
+        "element": "g1458"
+      },
+      "6": {
+        "element": "g1440"
+      },
+      "7": {
+        "element": "g2489"
+      },
+      "8": {
+        "element": "g2495"
+      },
+      "9": {
+        "element": "path2365"
+      },
+      "10": {
+        "element": "path5183"
+      },
+      "15": {
+        "element": "g1451"
+      },
+      "11": {
+        "element": "g1435",
+        "clip": [
+          0.27,
+          0,
+          0.46,
+          0.38
+        ]
+      },
+      "12": {
+        "element": "g1435",
+        "clip": [
+          0.27,
+          0.62,
+          0.46,
+          0.38
+        ]
+      },
+      "13": {
+        "element": "g1435",
+        "clip": [
+          0,
+          0.27,
+          0.38,
+          0.46
+        ]
+      },
+      "14": {
+        "element": "g1435",
+        "clip": [
+          0.62,
+          0.27,
+          0.38,
+          0.46
+        ]
+      }
+    },
+    "sticks": [
+      {
+        "element": "g2489"
+      },
+      {
+        "element": "g2495"
+      }
+    ],
+    "triggers": [
+      {
+        "element": "path8519"
+      },
+      {
+        "element": "path1458"
+      }
+    ]
+  },
+  "ps3": {
+    "buttons": {
+      "0": {
+        "element": "path914"
+      },
+      "1": {
+        "element": "circle1134"
+      },
+      "2": {
+        "element": "circle8364"
+      },
+      "3": {
+        "element": "circle8366"
+      },
+      "4": {
+        "element": "rect8372"
+      },
+      "5": {
+        "element": "circle8370"
+      },
+      "6": {
+        "element": "path8379"
+      },
+      "7": {
+        "element": "circle1244"
+      },
+      "8": {
+        "element": "circle8368"
+      },
+      "9": {
+        "element": "l1"
+      },
+      "10": {
+        "element": "r1"
+      },
+      "11": {
+        "element": "path1639"
+      },
+      "12": {
+        "element": "path1637"
+      },
+      "13": {
+        "element": "path1635"
+      },
+      "14": {
+        "element": "path1620"
+      }
+    },
+    "sticks": [
+      {
+        "element": "circle1244"
+      },
+      {
+        "element": "circle8368"
+      }
+    ],
+    "triggers": [
+      {
+        "element": "l2"
+      },
+      {
+        "element": "r2"
+      }
+    ],
+    "marker_sticks": true
+  },
+  "generic": {
+    "buttons": {
+      "0": {
+        "element": "b0"
+      },
+      "1": {
+        "element": "b1"
+      },
+      "2": {
+        "element": "b2"
+      },
+      "3": {
+        "element": "b3"
+      },
+      "4": {
+        "element": "b4"
+      },
+      "5": {
+        "element": "b5"
+      },
+      "6": {
+        "element": "b6"
+      },
+      "7": {
+        "element": "stick0"
+      },
+      "8": {
+        "element": "stick1"
+      },
+      "11": {
+        "element": "b11"
+      },
+      "12": {
+        "element": "b12"
+      },
+      "13": {
+        "element": "b13"
+      },
+      "14": {
+        "element": "b14"
+      },
+      "9": {
+        "element": "b9"
+      },
+      "10": {
+        "element": "b10"
+      }
+    },
+    "sticks": [
+      {
+        "element": "stick0"
+      },
+      {
+        "element": "stick1"
+      }
+    ],
+    "triggers": [
+      {
+        "element": "t0"
+      },
+      {
+        "element": "t1"
+      }
+    ]
+  }
+}

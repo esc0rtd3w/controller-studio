@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "controller-studio"
+version = "1.0.0"
+description = "Desktop game controller input and stick diagnostics"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+dependencies = ["PySide6>=6.8,<7", "pygame-ce>=2.5.7,<3", "hidapi>=0.15,<1"]
+
+[project.gui-scripts]
+controller-studio = "controller_studio.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["controller_studio*"]
+
+[tool.setuptools.package-data]
+controller_studio = ["data/*.json", "data/*.txt", "data/controllers/*.svg", "data/controllers/*.json", "data/controllers/*.txt"]
